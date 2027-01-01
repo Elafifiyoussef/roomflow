@@ -15,3 +15,13 @@ A small Spring Boot web app to view, book and cancel campus rooms.
 - Write a failing test before any code.
 - Run ./mvnw verify before every commit.
 - Never delete or weaken an existing test without asking.
+
+## Agent skills
+
+### Issue tracker
+
+Track issues and specs in GitHub Issues for `Elafifiyoussef/roomflow`. See `docs/agents/issue-tracker.md`.
+
+### Domain docs
+
+RoomFlow uses a single-context layout. See `docs/agents/domain.md`.
